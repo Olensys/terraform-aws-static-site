@@ -34,7 +34,7 @@ resource "aws_acm_certificate" "site" {
 
   domain_name       = "site.${var.zone_domain}"
   validation_method = "DNS"
-  key_algorithm     = "EC_prime256v1"
+  key_algorithm     = "EC_secp384r1"
 
   lifecycle {
     create_before_destroy = true
