@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/Olensys/terraform-aws-static-site/compare/v1.1.0...v1.1.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **examples:** request an EC P-384 test certificate ([#13](https://github.com/Olensys/terraform-aws-static-site/issues/13)) ([c05c3f5](https://github.com/Olensys/terraform-aws-static-site/commit/c05c3f5dd9f84487e93c79af904fa51344b843b3))
+
 ## [1.1.0](https://github.com/Olensys/terraform-aws-static-site/compare/v1.0.5...v1.1.0) (2026-11-14)
 
 
